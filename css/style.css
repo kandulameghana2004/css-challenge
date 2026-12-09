@@ -1,0 +1,386 @@
+
+/* =========================================
+   CSS CHALLENGE
+   Warm Ivory + Nude Theme
+========================================= */
+
+/* COLOUR VARIABLES */
+
+:root {
+    --warm-ivory: #F8F5F1;
+    --nude: #E8D8C8;
+    --soft-cream: #EFE3D5;
+    --soft-mocha: #927D6D;
+    --deep-brown: #665347;
+    --dark-text: #40352E;
+    --white: #FFFFFF;
+}
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--warm-ivory);
+    color: var(--dark-text);
+    width: 100%;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    background-color: var(--nude);
+    color: var(--deep-brown);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: var(--dark-text);
+}
+
+/* =========================================
+   FLEXBOX SECTION
+========================================= */
+
+.flexbox-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: var(--warm-ivory);
+}
+
+.flexbox-section h2 {
+    color: var(--deep-brown);
+    margin-bottom: 10px;
+}
+
+.flexbox-section > p {
+    margin-bottom: 30px;
+}
+
+/* FLEXBOX CONTAINER */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* TECHNOLOGY CARDS */
+
+.card {
+    background-color: var(--white);
+    padding: 30px 20px;
+    border-radius: 14px;
+    border: 1px solid var(--nude);
+    flex: 1;
+    box-shadow: 0 4px 12px rgba(102, 83, 71, 0.10);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* TECHNOLOGY LOGOS */
+
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--soft-mocha);
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* CARD HOVER */
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(102, 83, 71, 0.18);
+}
+
+/* =========================================
+   CSS GRID SECTION
+========================================= */
+
+.grid-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: var(--soft-cream);
+}
+
+.grid-section h2 {
+    color: var(--deep-brown);
+    margin-bottom: 10px;
+}
+
+.grid-section > p {
+    margin-bottom: 30px;
+}
+
+/* GRID CONTAINER */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* GRID ITEMS */
+
+.grid-item {
+    background-color: var(--white);
+    border: 1px solid var(--nude);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(102, 83, 71, 0.10);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.grid-item h3 {
+    padding: 15px;
+    color: var(--deep-brown);
+}
+
+/* GRID HOVER */
+
+.grid-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(102, 83, 71, 0.18);
+}
+
+/* =========================================
+   CSS ANIMATION SECTION
+========================================= */
+
+.animation-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: var(--warm-ivory);
+}
+
+.animation-section h2 {
+    color: var(--deep-brown);
+    margin-bottom: 10px;
+}
+
+.animation-section > p {
+    margin-bottom: 30px;
+}
+
+/* ANIMATION BOXES */
+
+.animation-box {
+    background-color: var(--soft-cream);
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 14px;
+    border: 1px solid var(--nude);
+    box-shadow: 0 4px 12px rgba(102, 83, 71, 0.10);
+}
+
+.animation-box h3 {
+    color: var(--deep-brown);
+    margin-bottom: 20px;
+}
+
+/* ANIMATED BUTTON */
+
+.animated-button {
+    background-color: var(--soft-mocha);
+    color: var(--white);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.animated-button:hover {
+    background-color: var(--deep-brown);
+    transform: scale(1.08);
+    box-shadow: 0 5px 12px rgba(102, 83, 71, 0.2);
+}
+
+/* =========================================
+   LOADING SPINNER
+========================================= */
+
+.loader {
+    width: 45px;
+    height: 45px;
+    border: 5px solid var(--nude);
+    border-top: 5px solid var(--soft-mocha);
+    border-radius: 50%;
+    margin: 0 auto;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================================
+   FADE IN ANIMATION
+========================================= */
+
+.fade-text {
+    color: var(--dark-text);
+    font-size: 18px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* TABLET SCREENS */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .flexbox-section,
+    .grid-section,
+    .animation-section {
+        padding: 35px 15px;
+    }
+
+    /* Flexbox Cards */
+
+    .card-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Grid Gallery */
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+/* MOBILE SCREENS */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .flexbox-section h2,
+    .grid-section h2,
+    .animation-section h2 {
+        font-size: 22px;
+    }
+
+    /* Single Column Gallery */
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-item img {
+        height: 180px;
+    }
+
+    .card {
+        padding: 22px 15px;
+    }
+
+    .animation-box {
+        padding: 20px 15px;
+    }
+
+    .fade-text {
+        font-size: 16px;
+    }
+}
+
+/* IMAGE RESPONSIVENESS */
+
+img {
+    max-width: 100%;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
